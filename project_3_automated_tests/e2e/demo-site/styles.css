@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #f4efe7, #d8e2dc);
+  color: #1f2933;
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.panel {
+  width: min(680px, 100%);
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 24px 80px rgba(31, 41, 51, 0.12);
+}
+
+.lead {
+  margin-top: 8px;
+  color: #52606d;
+}
+
+.task-form {
+  display: grid;
+  grid-template-columns: 1fr 140px 120px;
+  gap: 12px;
+  margin: 24px 0 12px;
+}
+
+.task-form input,
+.task-form select,
+.task-form button,
+.filter-button {
+  border: 1px solid #cbd2d9;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font: inherit;
+}
+
+.task-form button,
+.filter-button.active {
+  background: #1f7a8c;
+  color: #fff;
+  border-color: #1f7a8c;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.task-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fbfc;
+  border: 1px solid #e4e7eb;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.error-message {
+  color: #b42318;
+  margin: 0 0 16px;
+}
+
+@media (max-width: 640px) {
+  .task-form {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+  }
+}
+

@@ -1,0 +1,13 @@
+{
+  "name": "task-manager-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "node serve-demo-site.cjs",
+    "test": "node run-e2e.cjs",
+    "test:raw": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.55.1"
+  }
+}
